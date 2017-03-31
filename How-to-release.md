@@ -18,10 +18,10 @@ Update versions of all plugins and feature to `x.x.x.qualifier`.
 
 ![Update versions](update-versions.png)
 
-Version policiy is
+Version policy is
 
-- If that release contains only bugfix, increment minor version like `2.0.1.qualifier`
-- If that release contains new features, increment major version like `2.1.0.qualifier`
+- If that release contains only bugfixes, increment patch version like `2.0.1.qualifier`
+- If that release contains new features, increment minor version like `2.1.0.qualifier`
 
 And add a tag like `2.0.1` or `2.1.0`.
 
