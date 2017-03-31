@@ -14,7 +14,7 @@ Import all these projects into your Eclipse. Futher, you have to import the upda
 
 ## Update versions of plugins and feature
 
-Update versions of all plugins (`META-INF/MANIFEST.MF`) and feature (`feature.xml`) to `x.x.x.qualifier`.
+Update versions of all plugins and feature to `x.x.x.qualifier`.
 
 > TODO: image
 
