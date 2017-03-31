@@ -16,7 +16,7 @@ Import all these projects into your Eclipse. Futher, you have to import the upda
 
 Update versions of all plugins and feature to `x.x.x.qualifier`.
 
-> TODO: image
+![Update versions](update-versions.png)
 
 Version policiy is
 
@@ -29,7 +29,7 @@ And add a tag like `2.0.1` or `2.1.0`.
 
 Open `site.xml` in the update site project and add the new version of the feature under the modeler category.
 
-> TODO: image
+![Add to the update site](update-site.png)
 
 "Build" the added feature. Then new plugin and feature jar files are generated into `/plugins` and `/features` directory, and `artifacts.jar` and `content.jar` are updated.
 
