@@ -10,7 +10,7 @@ AmaterasModeler consists following projects and the feature:
 - feature
   - net.java.amateras.modeler
 
-Import all these projects into your Eclipse. Futher, you have to import the update site from `gh-pages` branch of [amateras-update-site repository](https://github.com/takezoe/amateras-update-site).
+Import all these projects into your Eclipse. Futher, you have to import the update site from `gh-pages` branch of [amateras-update-site](https://github.com/takezoe/amateras-update-site) repository.
 
 ## Update versions of plugins and feature
 
