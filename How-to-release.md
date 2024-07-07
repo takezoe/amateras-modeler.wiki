@@ -1,6 +1,6 @@
 This document explains how to release AmaterasModeler to the update site.
 
-AmaterasModeler consists following projects and the feature:
+AmaterasModeler consists of following projects and the feature:
 
 - plugins
   - net.java.amateras.db
